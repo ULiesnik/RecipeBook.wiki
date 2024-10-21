@@ -24,9 +24,6 @@ Two main subsystems may be highlighted in Recipe Book application:
 
 <img width="1271" alt="User use-case diagram" src="https://github.com/user-attachments/assets/48638ec6-43ed-481d-a0d7-2c440d1a51f4">
 
-# Sequence diagram
-
-![Sequence diagram](https://github.com/user-attachments/assets/302ee37f-dce0-41c7-b132-3ec7f1800400)
 
 
 
