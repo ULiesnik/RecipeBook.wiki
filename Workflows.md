@@ -18,4 +18,9 @@
 
 ![Untitled (3)](https://github.com/user-attachments/assets/ddb1ef12-e881-448e-8fbc-384c32bd7eb8)
 
+# Like adding sequence diagram
+
+![Untitled (4)](https://github.com/user-attachments/assets/096132a0-ee23-4d9a-a76f-0b2e116ea2a3)
+
+
 
