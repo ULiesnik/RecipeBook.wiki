@@ -12,6 +12,6 @@ This architecture diagram describes a web application built using ASP.NET Core M
 3. **PostgreSQL Database (PostgreSQL DB)** – A centralized database that stores and retrieves data through the data access layer.
 
 4. **Frontend Cluster:**
-    * **Razor Pages **– The frontend component responsible for rendering pages to be displayed in the user's browser.
+    * **Razor Pages**– The frontend component responsible for rendering pages to be displayed in the user's browser.
 
 5. **Mailtrap SMTP** – An external email service used to send emails, invoked by the business logic to deliver messages to the user.
