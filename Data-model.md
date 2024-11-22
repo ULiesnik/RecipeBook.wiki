@@ -63,23 +63,23 @@ Description: Maps ingredients to recipes with details.
 * measure: Unit of measurement (e.g., tablespoons, grams).
 
 # Retention policy by table
-## User Table
+## User table
 * Active Users: Retain data indefinitely while the user account is active.
 * Inactive Users: Delete accounts and associated data after 2–3 years of inactivity unless the user requests deletion sooner.
 * Deleted Accounts: Anonymize or delete personal data immediately or within 30–90 days after account deletion. Retain transaction logs (e.g., comments, recipes) without personal identifiers.
-## Recipe Table
+## Recipe table
 * Active Recipes: Retain indefinitely unless the creator deletes them.
 * Deleted Recipes: Retain for a grace period (e.g., 30 days) to allow recovery in case of accidental deletion. Afterward, permanently delete.
-## Category Table
+## Category table
 * Categories can be retained indefinitely as they are non-sensitive and reusable.
-## Ingredient Table
+## Ingredient table
 * Ingredients can be retained indefinitely since they are non-sensitive.
-## Comment Table
+## Comment table
 * Active Comments: Retain indefinitely unless flagged for moderation or deleted by the user.
 * Deleted Comments: Anonymize user information and retain only for statistical or moderation purposes (e.g., 30 days before permanent deletion).
-## Like Table
+## Like table
 * Retain indefinitely or until the associated recipe/user account is deleted. 
 * For deleted accounts, anonymize user data.
-## Ingredients_for_recipes Table
+## Ingredients_for_recipes table
 * Retain as long as the associated recipe exists. 
 * Delete when the recipe is deleted.
