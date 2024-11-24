@@ -62,6 +62,19 @@ Description: Maps ingredients to recipes with details.
 * amount: Quantity of the ingredient used.
 * measure: Unit of measurement (e.g., tablespoons, grams).
 
+# Security Considerations
+
+**1. Sensitive Fields:**
+* Ensure the password field in the User table is hashed and not stored in plaintext.
+* Protect email and user_id fields to maintain privacy.
+
+**2. Access Control:**
+* Implement role-based access control (RBAC) for admin, user, and public access levels.
+* Restrict access to modify or delete records to authorized users.
+
+**3. Data Moderation:**
+* Implement moderation for text fields in Comment to avoid inappropriate content.
+
 # Retention policy by table
 ## User table
 * Active Users: Retain data indefinitely while the user account is active.
