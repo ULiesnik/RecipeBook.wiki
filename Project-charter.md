@@ -1,5 +1,3 @@
-# Project Charter: Recipe Book
-
 ## 1. Objectives
 
 The primary objectives of the Recipe Book project are:
