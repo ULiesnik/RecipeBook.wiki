@@ -1,4 +1,3 @@
-# Project Schedule, Resources, and Budget
 
 ## 📅 Project Schedule (Timeline with Tasks, Dependencies, and Deadlines)
 
