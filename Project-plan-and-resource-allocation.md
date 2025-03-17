@@ -1,0 +1,68 @@
+# Project Schedule, Resources, and Budget
+
+## 📅 Project Schedule (Timeline with Tasks, Dependencies, and Deadlines)
+
+| **Task** | **Start Date** | **End Date** | **Tags** | **Assigned To** |
+|----------|--------------|------------|----------------|----------------|
+| **Team Formation** | 01.03 | 11.03 | None | All team members |
+| **Project Planning & Task Breakdown** | 11.03 | 13.03 | None | All team members |
+| **Kanban Board Creation** | 11.03 | 14.03 | None | Uliana Liesnik |
+| **Setting up GitHub Issues** | 11.03 | 14.03 | None | Oleksii Hytsiv |
+| **Documentation for Team Formation** | 11.03 | 17.03 | Documentation | Oleksii Hytsiv |
+| **Project Charter Document** | 11.03 | 17.03 | Documentation | Uliana Liesnik |
+| **Requirements Engineering** | 11.03 | 17.03 | Documentation | Anastasia Baykenych |
+| **Documentation for Project Plan and Resource allocation** | 11.03 | 17.03 | Documentation | Uliana Liesnik |
+| **Mockups** | 11.03 | 17.03 | UI/UX | Vitalii Kusiak |
+| **Refactoring Nuget Packages Dependencies** | 14.03 | 25.03 | Refactoring | Anastasia Baykenych |
+| **Refactoring Old Codebase** | 11.03 | 31.03 | Refactoring | Uliana Liesnik, Oleksii Hytsiv |
+| **Database Schema & Optimization** | 14.03 | 25.03 | Refactoring | Anastasia Baykenych |
+| **UI Refactoring** | 14.03 | 25.03 | Refactoring | Vitalii Kusiak |
+| **Feature Development (Search, Recipe Submission, User Auth, etc.)** | 18.03 | 30.04 | Feature Development | All team members |
+| **Automated Tests Implementation** | 01.04 | 14.04 | Tests | All team members |
+| **Manual Test Cases** | 01.04 | 14.04 | Tests | Vitalii Kusiak |
+| **CI/CD Pipeline Implementation** | 15.04 | 19.05 | CI/CD | Oleksii Hytsiv |
+| **Final Testing & Bug Fixes** | 01.05 | 17.05 | None | All team members |
+| **Project Deployment & Review** | 18.05 | 19.05 | None | All team members |
+
+---
+
+## 👥 Resource Allocation
+
+### **Human Resources**: 
+Team of 4 (see more at team roles page)
+
+### **Technological Resources**
+- **Development:** .NET (Entity Framework, MVC with Razor Pages)
+- **Database:** PostgreSQL (Azure-hosted in plans)
+- **Source Control & Project Management:** GitHub (Kanban Board, GitHub Issues with GitHub Progects)
+- **CI/CD:** GitHub Actions for automated deployment and testing
+- **Hosting:** Azure (App Service, Database)
+- **Mockups:** Figma (UI Mockups)
+- **Documentation:** GitHub Wiki
+
+---
+
+## 💰 Budget Estimate
+
+| **Item** | **Estimated Cost** |
+|----------|------------------|
+| **Azure Hosting (Web App, Database, Storage)** | $50-$100/month |
+| **Domain & SSL Certificate** | $10-$50/year |
+| **CI/CD (GitHub Actions Usage)** | Free for small projects, but potential cost for extra usage |
+| **Mockup Tools (Figma, Free Plan Available)** | $0 |
+| **Developer Resources (Local Dev Environments, IDEs)** | Mostly free (Visual Studio Code, PostgreSQL) |
+| **Total Estimated Budget (3-month period)** | **$150-$500** |
+📌 **Note:** There may be no hosting in the closest future, in that case Estimated budget may go down to zero. 
+
+---
+
+## 🚀 Next Steps
+- Assign more tasks in **GitHub Issues** based on the schedule.
+- Use **Milestones** in GitHub to track major deadlines.
+- Regular **weekly check-ins** to ensure progress.
+- Monitor budget & adjust resources as needed.
+
+---
+
+📌 **Note:** This document will be updated as the project progresses.
+
