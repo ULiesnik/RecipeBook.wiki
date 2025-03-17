@@ -13,15 +13,15 @@
 | **Requirements Engineering** | 11.03 | 17.03 | Documentation | Anastasia Baykenych |
 | **Documentation for Project Plan and Resource allocation** | 11.03 | 17.03 | Documentation | Uliana Liesnik |
 | **Mockups** | 11.03 | 17.03 | UI/UX | Vitalii Kusiak |
-| **Refactoring Nuget Packages Dependencies** | 14.03 | 25.03 | Refactoring | Anastasia Baykenych |
-| **Refactoring Old Codebase** | 11.03 | 31.03 | Refactoring | Uliana Liesnik, Oleksii Hytsiv |
+| **Refactoring Nuget Packages Dependencies** | 14.03 | 20.03 | Refactoring | Anastasia Baykenych |
+| **Refactoring Old Codebase** | 20.03 | 31.03 | Refactoring | Uliana Liesnik, Oleksii Hytsiv |
 | **Database Schema & Optimization** | 14.03 | 25.03 | Refactoring | Anastasia Baykenych |
-| **UI Refactoring** | 14.03 | 25.03 | Refactoring | Vitalii Kusiak |
+| **UI Refactoring** | 20.03 | 01.04 | Refactoring | Vitalii Kusiak |
 | **Feature Development (Search, Recipe Submission, User Auth, etc.)** | 18.03 | 30.04 | Feature Development | All team members |
 | **Automated Tests Implementation** | 01.04 | 14.04 | Tests | All team members |
 | **Manual Test Cases** | 01.04 | 14.04 | Tests | Vitalii Kusiak |
-| **CI/CD Pipeline Implementation** | 15.04 | 19.05 | CI/CD | Oleksii Hytsiv |
-| **Final Testing & Bug Fixes** | 01.05 | 17.05 | None | All team members |
+| **CI/CD Pipeline Implementation** | 15.04 | 15.05 | CI/CD | Oleksii Hytsiv |
+| **Final Testing & Bug Fixes** | 15.05 | 17.05 | None | All team members |
 | **Project Deployment & Review** | 18.05 | 19.05 | None | All team members |
 
 ---
