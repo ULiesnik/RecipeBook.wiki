@@ -28,6 +28,11 @@
 ![Online Gantt 20250318](https://github.com/user-attachments/assets/f2861c53-5fd2-4b44-be04-480f30dd9895)
 
 ---
+## Network Diagram
+![res (2)_page-0001](https://github.com/user-attachments/assets/461396b4-fc5a-459f-9938-228f03b42dfa)
+
+
+---
 
 ## 🚀 Next Steps
 - Assign more tasks in **GitHub Issues** based on the schedule.
