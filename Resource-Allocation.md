@@ -24,6 +24,7 @@ Team of 4 (see more at team roles page)
 | **Mockup Tools (Figma, Free Plan Available)** | $0 |
 | **Developer Resources (Local Dev Environments, IDEs)** | Mostly free (Visual Studio Code, PostgreSQL) |
 | **Total Estimated Budget (3-month period)** | **$150-$500** |
+---
 📌 **Note:** There may be no hosting in the closest future, in that case Estimated budget may go down to zero. 
 
 
