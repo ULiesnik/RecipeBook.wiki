@@ -13,8 +13,8 @@
 | **Documentation for Project Plan and Resource allocation** | 11.03 | 17.03 | Documentation | Uliana Liesnik |
 | **Mockups** | 11.03 | 17.03 | UI/UX | Vitalii Kusiak |
 | **Refactoring Nuget Packages Dependencies** | 17.03 | 20.03 | Refactoring | Anastasia Baykenych |
-| **Refactoring Old Codebase** | 21.03 | 01.04 | Refactoring | Uliana Liesnik, Oleksii Hytsiv |
-| **Database Schema & Optimization** | 21.03 | 01.04 | Refactoring | Anastasia Baykenych |
+| **Refactoring Old Codebase** | 21.03 | 01.04 | Refactoring | Uliana Liesnik, Anastasia Baykenych |
+| **Database Schema & Optimization** | 21.03 | 01.04 | Refactoring | Oleksii Hytsiv |
 | **UI Refactoring** | 21.03 | 01.04 | Refactoring | Vitalii Kusiak |
 | **Feature Development (Search, Recipe Submission, User Auth, etc.)** | 21.03 | 07.04 | Feature Development | All team members |
 | **Automated Tests Implementation** | 27.03 | 11.04 | Tests | All team members |
