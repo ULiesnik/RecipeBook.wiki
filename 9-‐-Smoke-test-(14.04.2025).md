@@ -34,7 +34,7 @@ Smoke testing performed to verify that the core functionality of RecipeBook is w
 
 ## 🚦 Smoke Test Result
 
-- **Passed**: 10  
+- **Passed**: 11  
 - **Failed**: 3  
 - **Warnings**: 1  
 
