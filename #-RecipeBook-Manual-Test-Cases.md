@@ -82,7 +82,7 @@
 | 59 | Focus on success messages | Messages easy to notice | - |
 ---
 ## Email Notifications
-| #  | Test Case | Expected Result | Possible Defect |
+| #  | Test Case | Expected Result | Defect found |
 |----|-----------|------------------|------------------|
 | 60  | Registration confirmation email | Email received | - |
 | 61  | Password reset email | Contains reset link | - |
@@ -112,7 +112,7 @@
 | 77 | View recipes details | Scrollable or grid, no images overflow | - |
 ---
 ## Data Validation (Forms)
-| #  | Test Case | Expected Result | Possible Defect |
+| #  | Test Case | Expected Result | Defect found |
 |----|-----------|------------------|------------------|
 | 78 | Recipe title required | Error if empty | - |
 | 79 | Tag character limit | Enforced | - |
@@ -124,7 +124,7 @@
 | 85 | Required fields marked | Asterisk present | Not implemented on UI, unclear to user |
 ---
 ## Security
-| #  | Test Case | Expected Result | Possible Defect |
+| #  | Test Case | Expected Result | Defect found |
 |----|-----------|------------------|------------------|
 | 86 | Strong password | Only 8+ symbols with at least one number, uppercase and lowercase letter and other symbol allowed | - |
 | 87 | Accessing other user’s private data | Access denied | - |
@@ -136,7 +136,7 @@
 | 93 | Session ends after timeout | Works | - |
 ---
 ## Performance & Load
-| #  | Test Case | Expected Result | Possible Defect |
+| #  | Test Case | Expected Result | Defect found |
 |----|-----------|------------------|------------------|
 | 94 | Load page with many recipes | Loads fast | A bit slow load |
 | 95 | Scroll through page | Smooth | - |
@@ -154,21 +154,36 @@
 | 103 | Other logs | All actions logged | - |
 | 104 | Logs for errors | Error messages shown with all details | - |
 ---
-# Summary of Defects Found
+## Summary of Defects Found
 
-#2: No error message shown when signing up with an existing username, although user is not created.
+#2: No error message shown when signing up with an existing username, although the user is not created.
+
 #5: Weak passwords are rejected, but no message is shown to the user.
-#14: No rate limiting implemented on login attempts (brute force protection missing).
+
+#14: No rate limiting implemented on login attempts (brute-force protection missing).
+
 #19: Editing a recipe is not implemented yet.
-#24-26: Search functionality (by title, ingredient, and tag) is not implemented.
+
+#24–26: Search functionality (by title, ingredient, and tag) is not implemented.
+
 #32: Editing user profile is not implemented.
+
 #41: Comment editing is not implemented yet.
+
 #67: Application crashes if the server is down.
+
 #68: 404 error page displays a system error instead of a friendly message.
+
 #69: Internal errors expose stack traces instead of user-friendly messages.
+
 #70: Error messages don't guide users clearly to the problem field (no scroll/focus).
+
 #84: Some validation cases do not display error messages.
+
 #85: Required fields are not marked visually (e.g., asterisks), making them unclear.
+
 #90: No login attempt limiting — brute force login is possible.
+
 #91: HTTP is not redirected to HTTPS (accepted in dev mode).
+
 #94: Page with many recipes loads slowly.
