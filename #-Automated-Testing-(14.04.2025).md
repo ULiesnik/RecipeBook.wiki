@@ -1,6 +1,6 @@
-**Date:** 2025-04-13
-**Environment:** Visual Studio Code (Test explorer), GitHub Actions
-**Frameworks:** .Net6.0, xUnit, Moq
+* **Date:** 2025-04-13
+* **Environment:** Visual Studio Code (Test explorer), GitHub Actions
+* **Frameworks:** .Net6.0, xUnit, Moq
 
 ## Objective:
 
