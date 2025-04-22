@@ -154,6 +154,7 @@
 | 103 | Other logs | All actions logged | - |
 | 104 | Logs for errors | Error messages shown with all details | - |
 ---
+## Defects Summary
 | #   | Description                                                                 | Priority |
 |------|-----------------------------------------------------------------------------|----------|
 | 2    | No error message shown when signing up with an existing username           | Medium   |
