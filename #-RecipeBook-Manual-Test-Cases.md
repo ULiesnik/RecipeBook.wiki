@@ -155,21 +155,21 @@
 | 104 | Logs for errors | Error messages shown with all details | - |
 ---
 ## Defects Summary
-| #   | Description                                                                 | Priority |
-|------|-----------------------------------------------------------------------------|----------|
-| 2    | No error message shown when signing up with an existing username           | Medium   |
-| 5    | Weak passwords rejected without user message                               | Medium   |
-| 14   | No rate limiting on login attempts (brute-force protection missing)        | High     |
-| 19   | Recipe editing not implemented                                             | Medium   |
-| 24–26| Search functionality not implemented                                       | High     |
-| 32   | User profile editing not implemented                                       | Medium   |
-| 41   | Comment editing not implemented                                            | Low      |
-| 67   | App crashes when the server is down                                        | High     |
-| 68   | 404 error shows system error instead of friendly page                      | Medium   |
-| 69   | Stack traces exposed on internal errors                                    | High     |
-| 70   | Error messages don't guide users to failed fields                          | Medium   |
-| 84   | Some form validation errors don’t display messages                         | Medium   |
-| 85   | Required fields not visually marked                                        | Low      |
-| 90   | Brute-force login possible due to no limiting                              | High     |
-| 91   | No HTTPS redirection (dev mode acceptable)                                 | Low      |
-| 94   | Page with many recipes loads slowly                                        | Medium   |
+| #   | Test Case | Expected Result | Actual result                                                                 | Priority |
+|------|--------------------------------|----------------------------|-----------------------------------------------------------------------|----------|
+| 2    | Sign up with existing username | Error message shown | No error message shown when signing up with an existing username           | Medium   |
+| 5    | Sign up with weak password | Warning or rejection | Weak passwords rejected without user message                               | Medium   |
+| 14   | Login rate limiting | Login blocked after too many attempts | No rate limiting on login attempts (brute-force protection missing)   | High     |
+| 19   | Edit own recipe | Update successful | Recipe editing not implemented                                             | Medium   |
+| 24–26| Search by title/tag | Matches found | Search functionality not implemented                                       | High     |
+| 32   | Edit profile | Changes saved | User profile editing not implemented                                       | Medium   |
+| 41   | Edit comment | Updated comment | Comment editing not implemented                                            | Low      |
+| 67   | Server down | Graceful error | App crashes when the server is down                                        | High     |
+| 68   | 404 page test | Friendly page | 404 error shows system error instead of friendly page                      | Medium   |
+| 69   | Internal error simulation | User-friendly error page | Stack traces exposed on internal errors                                    | High     |
+| 70   | Form error focus | Scroll to error | Error messages don't guide users to failed fields                          | Low   |
+| 84   | Error messages for validation | Clear and understandable messages | Some form validation errors don’t display messages    | Medium   |
+| 85   | Required fields marked | Asterisk present | Required fields not visually marked                                        | Low      |
+| 90   | Login tries limiting | Blocked after many tries | Brute-force login possible due to no limiting                              | High     |
+| 91   | HTTPS enforced | Redirected to HTTPS | No HTTPS provided (dev mode acceptable)                                 | Low      |
+| 94   | Load page with many recipes | Loads fast | Page with many recipes loads slowly                                        | Medium   |
