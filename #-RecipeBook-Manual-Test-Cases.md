@@ -154,36 +154,21 @@
 | 103 | Other logs | All actions logged | - |
 | 104 | Logs for errors | Error messages shown with all details | - |
 ---
-## Summary of Defects Found
-
-#2: No error message shown when signing up with an existing username, although the user is not created.
-
-#5: Weak passwords are rejected, but no message is shown to the user.
-
-#14: No rate limiting implemented on login attempts (brute-force protection missing).
-
-#19: Editing a recipe is not implemented yet.
-
-#24–26: Search functionality (by title, ingredient, and tag) is not implemented.
-
-#32: Editing user profile is not implemented.
-
-#41: Comment editing is not implemented yet.
-
-#67: Application crashes if the server is down.
-
-#68: 404 error page displays a system error instead of a friendly message.
-
-#69: Internal errors expose stack traces instead of user-friendly messages.
-
-#70: Error messages don't guide users clearly to the problem field (no scroll/focus).
-
-#84: Some validation cases do not display error messages.
-
-#85: Required fields are not marked visually (e.g., asterisks), making them unclear.
-
-#90: No login attempt limiting — brute force login is possible.
-
-#91: HTTP is not redirected to HTTPS (accepted in dev mode).
-
-#94: Page with many recipes loads slowly.
+| #   | Description                                                                 | Priority |
+|------|-----------------------------------------------------------------------------|----------|
+| 2    | No error message shown when signing up with an existing username           | Medium   |
+| 5    | Weak passwords rejected without user message                               | Medium   |
+| 14   | No rate limiting on login attempts (brute-force protection missing)        | High     |
+| 19   | Recipe editing not implemented                                             | Medium   |
+| 24–26| Search functionality not implemented                                       | High     |
+| 32   | User profile editing not implemented                                       | Medium   |
+| 41   | Comment editing not implemented                                            | Low      |
+| 67   | App crashes when the server is down                                        | High     |
+| 68   | 404 error shows system error instead of friendly page                      | Medium   |
+| 69   | Stack traces exposed on internal errors                                    | High     |
+| 70   | Error messages don't guide users to failed fields                          | Medium   |
+| 84   | Some form validation errors don’t display messages                         | Medium   |
+| 85   | Required fields not visually marked                                        | Low      |
+| 90   | Brute-force login possible due to no limiting                              | High     |
+| 91   | No HTTPS redirection (dev mode acceptable)                                 | Low      |
+| 94   | Page with many recipes loads slowly                                        | Medium   |
